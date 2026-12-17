@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.milesbuilds/docs",
+  "title": "Miles builds docs",
+  "description": "Search and read milesbuilds.dev: GitHub Actions security guides, Wall data and Preflight checks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://milesbuilds.dev/developers",
+  "repository": { "url": "https://github.com/milesbuildsdev/milesbuilds", "source": "github" },
+  "icons": [{ "src": "https://milesbuilds.dev/assets/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://milesbuilds.dev/mcp/docs" }]
+}

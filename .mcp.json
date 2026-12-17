@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "milesbuilds": { "type": "http", "url": "https://milesbuilds.dev/mcp" },
+    "milesbuilds-docs": { "type": "http", "url": "https://milesbuilds.dev/mcp/docs" }
+  }
+}

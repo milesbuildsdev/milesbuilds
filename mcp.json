@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "milesbuilds": { "type": "streamable-http", "url": "https://milesbuilds.dev/mcp" },
+    "milesbuilds-docs": { "type": "streamable-http", "url": "https://milesbuilds.dev/mcp/docs" }
+  }
+}

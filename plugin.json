@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "milesbuilds",
+  "displayName": "Miles builds: GitHub Actions security",
+  "version": "1.0.0",
+  "description": "Pin GitHub Actions to commit SHAs, review workflows for supply-chain risks, and run the Vibe App Preflight checks. Skills plus the milesbuilds.dev MCP server.",
+  "author": { "name": "Miles", "email": "hello@milesbuilds.dev", "url": "https://milesbuilds.dev" },
+  "homepage": "https://milesbuilds.dev/developers",
+  "repository": "https://github.com/milesbuildsdev/milesbuilds",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://milesbuilds.dev/privacy",
+  "keywords": ["github-actions", "security", "supply-chain", "pinning", "ci", "mcp"]
+}

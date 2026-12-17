@@ -1,0 +1,15 @@
+{
+  "name": "milesbuilds",
+  "version": "1.0.0",
+  "description": "Pin GitHub Actions to commit SHAs, check Workflow Wall scores and search milesbuilds.dev from the terminal.",
+  "bin": { "milesbuilds": "bin/milesbuilds.js" },
+  "files": ["bin/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["github-actions", "security", "supply-chain", "pin", "sha", "cli", "mcp"],
+  "homepage": "https://milesbuilds.dev/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/milesbuildsdev/milesbuilds.git" },
+  "bugs": { "url": "https://github.com/milesbuildsdev/milesbuilds/issues", "email": "hello@milesbuilds.dev" },
+  "author": "Miles <hello@milesbuilds.dev> (https://milesbuilds.dev)",
+  "license": "MIT",
+  "mcpName": "dev.milesbuilds/mcp"
+}
